@@ -4,7 +4,7 @@ V kategorii [**Vize produktu**](https://github.com/danekja/ymanager/wiki/Vize-pr
 
 
 * [Požadavky](https://github.com/danekja/ymanager/wiki/Po%C5%BEadavky)
-* * [Případy užití](https://github.com/danekja/ymanager/wiki/P%C5%99%C3%ADpady-u%C5%BEit%C3%AD)
+  * [Případy užití](https://github.com/danekja/ymanager/wiki/P%C5%99%C3%ADpady-u%C5%BEit%C3%AD)
 
 * [Architektura](https://github.com/danekja/ymanager/wiki/Architektura)
-* * [Logický model](https://github.com/danekja/ymanager/wiki/Logick%C3%BD-model)
+  * [Logický model](https://github.com/danekja/ymanager/wiki/Logick%C3%BD-model)
