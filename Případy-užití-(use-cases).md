@@ -1,0 +1,1 @@
+Zde se nacházejí jednotlivé případy užití, které popisují a zobrazují na diagramech chování celého systému v komplexní podobě. 
