@@ -47,4 +47,18 @@
 
 ## Mimofunkční požadavky
 
+* Aplikace bude obsahovat testy:
+  * jednotkové
+  * funkcionální
+
+* Nasazení aplikace přes automatické nástroje
+
 ## Technické požadavky
+
+* Webová aplikace ve frameworku AngularJS
+* Serverová aplikace v jazyce Java využitím frameworku Spring
+* Přihlašování přes Google OAuth
+* Data ukládána do databázového systému MariaDB
+* Verzovací systém Git
+* Zdrojové kódy ukládány na portál github.com
+* Aplikace poběží v kontejneru využitím Dockeru
