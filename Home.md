@@ -1,10 +1,8 @@
-Cílem tohoto projektu je vytvořit aplikaci, která usnadní aktivity v rámci zaměstnanecké agendy. Aplikace má pomoci zpřehlednit situaci ve firmě, kdy pro každého zaměstnance bude digitálně evidován čas pracovní neschopnosti (sick-days) a přesčasů.
+The goal of this project is to create an application, which should allows for employees to easily take a sick day or holiday. The application should help to facility a situation in the company, where for each employee will be a log when the are not at work.
 
-V kategorii [**Vize produktu**](https://github.com/danekja/ymanager/wiki/Vize-projektu) se nacházejí podrobnější informace, jaký směrem projekt směřuje.
+In the category [**Project vision**](https://github.com/danekja/ymanager/wiki/project_vision) are described some detailed information about the key functionalities.
 
-
-* [Požadavky](https://github.com/danekja/ymanager/wiki/Po%C5%BEadavky)
-  * [Případy užití](https://github.com/danekja/ymanager/wiki/P%C5%99%C3%ADpady-u%C5%BEit%C3%AD)
-
-* [Architektura](https://github.com/danekja/ymanager/wiki/Architektura)
-  * [Logický model](https://github.com/danekja/ymanager/wiki/Logick%C3%BD-model)
+* [Requirements](https://github.com/danekja/ymanager/wiki/requirements)
+  * [Use cases](https://github.com/danekja/ymanager/wiki/use_cases)
+* [Architecture](https://github.com/danekja/ymanager/wiki/architecture)
+  * [Logical model](https://github.com/danekja/ymanager/wiki/logical_schema)
